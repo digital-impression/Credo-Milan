@@ -333,6 +333,23 @@
     right: clamp(1rem, 3vw, 2.5rem);
     color: rgba(244, 241, 234, .55);
   }
+  /* De weg terug naar de cookievraag. Spiegelt het adres: zelfde regel,
+     andere hoek. De vulling maakt hem raakbaar zonder dat hij groter oogt. */
+  .keuze-cookies {
+    position: absolute; z-index: 4;
+    bottom: clamp(.7rem, 2vw, 1.4rem);
+    left: clamp(1rem, 3vw, 2.5rem);
+    padding: .7rem .7rem .7rem 0; margin: -.7rem 0;
+    background: none; border: 0; cursor: pointer;
+    color: rgba(244, 241, 234, .55);
+    transition: color .25s ease;
+  }
+  .keuze-cookies:hover, .keuze-cookies:focus-visible { color: var(--bone); }
+  /* Op de smalste telefoons passen adres en knop niet naast elkaar. */
+  @media (max-width: 379px) {
+    .keuze-cookies { left: auto; right: clamp(1rem, 3vw, 2.5rem);
+                     bottom: calc(clamp(.7rem, 2vw, 1.4rem) + 1.5rem); padding-right: 0; }
+  }
 </style>
 </head>
 
@@ -467,6 +484,7 @@
   </div>
 
   <p class="keuze-adres grain-pin eyebrow">Kapelstraat 89 &middot; 3590 Diepenbeek</p>
+  <button type="button" data-cookiekeuze class="keuze-cookies grain-pin eyebrow">Cookies</button>
 </section>
 
 </main>
@@ -544,6 +562,7 @@
 </script>
 
 <script src="../assets/js/credo.js" defer></script>
+<script src="../assets/js/credo-meting.js" defer></script>
 
 <script>
   /* Het intro van twee seconden. Eenmaal per sessie: wie van een subpagina

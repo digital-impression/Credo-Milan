@@ -249,6 +249,7 @@ V2 = {
 "Bel ons": ("Call us","Appelez-nous"),
 "Contact": ("Contact","Contact"),
 "Cookies": ("Cookies","Cookies"),
+"Cookievoorkeuren": ("Cookie settings","Pr&eacute;f&eacute;rences cookies"),
 "Energie": ("Energy","&Eacute;nergie"),
 "Hertest": ("Retest","Retest"),
 "Inzicht": ("Insight","Perspicacit&eacute;"),

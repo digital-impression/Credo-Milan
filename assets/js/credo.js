@@ -546,6 +546,8 @@
         if (!r.ok) throw new Error(r.status);
         setStatus(status, 'Bedankt — we bellen je binnen twee werkdagen terug.', true);
         form.reset();
+        // Alleen het feit dat er een aanvraag was. Wat erin stond, gaat nergens heen.
+        if (window.credoMeet) window.credoMeet('aanvraag_verstuurd');
       }).catch(function () {
         setStatus(status, 'Versturen lukte niet. Bel ons op +32 480 62 85 45 of mail naar ' + MAILTO + '.', false);
       }).then(function () {
