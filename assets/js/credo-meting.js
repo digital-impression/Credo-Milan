@@ -26,7 +26,7 @@
 (function () {
   'use strict';
 
-  var GTM_ID  = '';
+  var GTM_ID  = 'GTM-P4VF7GG2';
   var SLEUTEL = 'credo-cookiekeuze';
   var GELDIG  = 183 * 24 * 60 * 60 * 1000;   // zes maanden
 
